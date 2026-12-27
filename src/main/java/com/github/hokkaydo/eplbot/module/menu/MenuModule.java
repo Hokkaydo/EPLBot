@@ -16,7 +16,6 @@ public class MenuModule extends Module {
         super(guildId);
         menuSender = new MenuSender(guildId);
         menuCommand = new MenuCommand(menuSender);
-        menuSender.start();
     }
 
     @Override
@@ -32,6 +31,12 @@ public class MenuModule extends Module {
     @Override
     public List<ListenerAdapter> getListeners() {
         return List.of();
+    }
+
+    @Override
+    public void enable() {
+        super.enable();
+        menuSender.start();
     }
 
     @Override
