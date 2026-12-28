@@ -158,8 +158,8 @@
 			"help": "Permet de charger les cours en base de données"
 		},
 		"menu": {
-			"description": "Permet de consulter le menu du restaurant universitaire \"Le Galilée\"",
-			"help": "Permet de consulter le menu du restaurant universitaire \"Le Galilée\"",
+			"description": "Permet de consulter le menu du restaurant universitaire \"Le Sablon\"",
+			"help": "Permet de consulter le menu du restaurant universitaire \"Le Sablon\"",
 			"not_found": "Menu introuvable"
 		},
 		"message_bird": {
@@ -327,6 +327,11 @@
 		"no_permission": "Vous n'avez pas la permission d'utiliser cette commande."
 	},
 	"warning.rss_channel_id_invalid": "Identifiant de canal d'envoi de flux RSS invalide ! Utilisez /config pour le modifier",
+	"menu": {
+		"not_published": "🍽️ Le menu de la semaine du Sablon n'est pas encore publié (le restaurant est peut-être fermé). Il sera ajouté ici dès qu'il sera disponible.",
+		"channel_not_setup": "Le salon du menu n'est pas configuré ou n'existe plus : renseignez `MENU_CHANNEL_ID` avec `/config` pour que le menu de la semaine y soit posté.",
+		"channel_no_permission": "Le bot ne peut pas écrire ou joindre de fichiers dans %s (salon du menu) : le menu y sera posté dès que ce sera possible."
+	},
 	"contributions": {
 		"enabled": "📥 Veille des contributions du Drive EPL activée : %d fichier(s) déjà présent(s). Utilisez /contributions pour les voir.",
 		"new": "📥 Nouvelle contribution : %s (%s)",

@@ -119,7 +119,12 @@ public class Config {
                     Object::toString,
                     Instant::parse,
                     "Date ISO-8601"
-            )
+            ),
+            // Monday (ISO-8601) of the last week for which the menu, or the waiting message, was sent
+            "MENU_LAST_WEEK", STRING_CONFIGURATION_VALUE.get(),
+            // Blank when no message is waiting for the menu
+            "MENU_WAITING_MESSAGE_ID", STRING_CONFIGURATION_VALUE.get(),
+            "MENU_LAST_URL", STRING_CONFIGURATION_VALUE.get()
     );
     static {
         // Configuration keys
