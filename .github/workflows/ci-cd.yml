@@ -93,6 +93,6 @@ jobs:
       - uses: appleboy/ssh-action@v1
         with:
           host:     ${{ secrets.VPS_HOST }}
-          username: hokkaydo
+          username: eplbot
           key:      ${{ secrets.VPS_SSH_KEY }}
           script:   source ~/.profile && cd docker/EPLBot && sh update.sh
